@@ -1,0 +1,7 @@
+# .gitignore
+Agent/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
